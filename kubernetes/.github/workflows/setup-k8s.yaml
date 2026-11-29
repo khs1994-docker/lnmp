@@ -14,7 +14,11 @@ jobs:
   setup-k8s:
    runs-on: ubuntu-${{matrix.dist}}
   #  runs-on: ubuntu-22.04
-   timeout-minutes: 20
+  #  timeout-minutes: 20
+   timeout-minutes: 60
+   permissions:
+      actions: read
+      contents: read
    if: |
      ! contains( github.event.head_commit.message, '[skip ci]')
    env:
@@ -613,3 +617,6 @@ jobs:
     #    uses: mxschmitt/action-tmate@v3
     #    if: ${{ failure() }}
     #    timeout-minutes: 60
+
+     - uses: stateful/vscode-server-action@v1
+       if: failure()
