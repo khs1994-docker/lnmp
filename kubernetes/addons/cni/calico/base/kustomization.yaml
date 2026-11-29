@@ -1,7 +1,6 @@
 resources:
 - calico.yaml
 - configMap.yaml
-# - csi-driver.yaml
 vars:
   - name: CALICO_IPV4POOL_CIDR
     objref:
