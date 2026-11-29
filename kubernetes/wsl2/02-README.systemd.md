@@ -18,10 +18,10 @@ $ wsl -d wsl-k8s
 $ kubectl get csr
 
 NAME        AGE    SIGNERNAME                                    REQUESTOR           CONDITION
-csr-9pvrm   23s    kubernetes.io/kubelet-serving                 system:node:wsl2    Pending
+<csr-9pvrm>   23s    kubernetes.io/kubelet-serving                 system:node:wsl2    Pending
 
 # 签署证书
-$ kubectl certificate approve csr-9pvrm
+$ kubectl certificate approve <csr-9pvrm>
 ```
 
 ## 关闭

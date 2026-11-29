@@ -622,7 +622,7 @@ jobs:
     #    if: ${{ failure() }}
     #    timeout-minutes: 60
 
-     - uses: stateful/vscode-server-action@v1
-       if: failure()
-       with:
-         timeout: '1000000'
+    #  - uses: stateful/vscode-server-action@v1
+    #    if: failure()
+    #    with:
+    #      timeout: '1000000'

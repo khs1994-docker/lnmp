@@ -536,7 +536,7 @@ storage:
       mode: 0644
       contents:
         source: http://{{SERVER_HOST}}:8080/etc/cri-containerd/certs.d/docker.io/hosts.toml
-    - path: ${K8S_ROOT}/etc/cni/net.d/99-loopback.conf
+    - path: ${K8S_ROOT}/etc/cni/net.d/99-loopback.conflist
       mode: 0644
       contents:
-        source: http://{{SERVER_HOST}}:8080/etc/cni/99-loopback.conf
+        source: http://{{SERVER_HOST}}:8080/etc/cni/99-loopback.conflist
