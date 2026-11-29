@@ -1,10 +1,19 @@
 resources:
-- deploy.yaml
+- crds.yaml
+- ingress-class.yaml
+- loadbalancer.yaml
+- nginx-config.yaml
+- nginx-ingress.yaml
+- ns-and-sa.yaml
+- rbac.yaml
 patches:
   - path: port.patch.json
     target:
       kind: Service
-      name: ingress-nginx-controller
+      name: nginx-ingress
       version: v1
-      namespace: ingress-nginx
+      namespace: nginx-ingress
       group: ""
+images:
+  - name: nginx/nginx-ingress
+    newName: ghcr.io/khs1994-docker/docker.io/nginx/nginx-ingress

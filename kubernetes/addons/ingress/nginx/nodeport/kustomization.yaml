@@ -4,15 +4,15 @@ patches:
   - path: service.patch.json
     target:
       kind: Service
-      name: ingress-nginx-controller
+      name: nginx-ingress
       version: v1
-      namespace: ingress-nginx
+      namespace: nginx-ingress
       group: ""
   # 默认的部署文件不会代理 tcp，这里增加该功能
-  - path: controller.patch.json
-    target:
-      kind: Deployment
-      group: apps
-      version: v1
-      namespace: ingress-nginx
-      name: ingress-nginx-controller
+  # - path: controller.patch.json
+  #   target:
+  #     kind: Deployment
+  #     group: apps
+  #     version: v1
+  #     namespace: nginx-ingress
+  #     name: nginx-ingress

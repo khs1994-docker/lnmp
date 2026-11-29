@@ -108,5 +108,10 @@
     "source": "snyk/snyk:docker",
     "dest": "snyk/snyk:docker",
     "append": true
+  },
+  {
+    "source": "nginx/nginx-ingress:5.8.1",
+    "dest": "nginx/nginx-ingress:5.8.1",
+    "append": true
   }
 ]

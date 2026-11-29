@@ -39,7 +39,7 @@ jobs:
         if: matrix.os == 'ubuntu' &&
             ( contains( github.event.head_commit.message, '[k8s]') || github.event_name == 'workflow_dispatch')
         env:
-          VERSION: 2.1.13
+          VERSION: 2.2.1
         run: |
           $env:LWPM_DOCKER_USERNAME=$env:LWPM_DOCKER_USERNAME_
           $env:LWPM_DOCKER_PASSWORD=$env:LWPM_DOCKER_PASSWORD_
@@ -111,7 +111,7 @@ jobs:
         if: matrix.os == 'windows' &&
             ( contains( github.event.head_commit.message, '[k8s]') || github.event_name == 'workflow_dispatch')
         env:
-          VERSION: 1.5.2
+          VERSION: 1.6.0
         run: |
           $env:LWPM_DOCKER_USERNAME=$env:LWPM_DOCKER_USERNAME_
           $env:LWPM_DOCKER_PASSWORD=$env:LWPM_DOCKER_PASSWORD_
@@ -135,7 +135,7 @@ jobs:
         if: matrix.os == 'windows' &&
             ( contains( github.event.head_commit.message, '[k8s]') || github.event_name == 'workflow_dispatch')
         env:
-          VERSION: 1.24
+          VERSION: 1.31
         run: |
           $env:LWPM_DOCKER_USERNAME=$env:LWPM_DOCKER_USERNAME_
           $env:LWPM_DOCKER_PASSWORD=$env:LWPM_DOCKER_PASSWORD_
@@ -183,7 +183,7 @@ jobs:
         if: matrix.os == 'windows' &&
             ( contains( github.event.head_commit.message, '[k8s]') || github.event_name == 'workflow_dispatch')
         env:
-          VERSION: 1.9.1
+          VERSION: 1.10.0
         run: |
           $env:LWPM_DOCKER_USERNAME=$env:LWPM_DOCKER_USERNAME_
           $env:LWPM_DOCKER_PASSWORD=$env:LWPM_DOCKER_PASSWORD_

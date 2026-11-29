@@ -1,5 +1,5 @@
 name: conmon
-version: 2.1.13
+version: 2.2.1
 url: "https://github.com/containers/conmon/releases/download/v${VERSION}/conmon.${env:lwpm_architecture}"
 url-mirror: https://${env:GITHUB_MIRROR}/containers/conmon/releases/download/v${VERSION}/conmon.${env:lwpm_architecture}
 scripts:
