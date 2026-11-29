@@ -1,11 +1,16 @@
 version = 4
 root = '/opt/k8s/var/lib/cri-containerd'
-state = '/run/containerd'
+state = '/run/cri-containerd'
 temp = ''
 disabled_plugins = []
 required_plugins = []
 oom_score = 0
 imports = []
+
+[debug]
+  level = 'debug'
+  format = ''
+  log_trace_id = false
 
 [plugins]
   [plugins.'io.containerd.cri.v1.images']
@@ -23,7 +28,7 @@ imports = []
       sandbox = 'registry.cn-hangzhou.aliyuncs.com/google_containers/pause:3.10'
 
     [plugins.'io.containerd.cri.v1.images'.registry]
-      config_path = '/opt/k8s/etc/cri-containerd/2.0/certs.d'
+      config_path = '/opt/k8s/etc/cri-containerd/2.3/certs.d'
 
     [plugins.'io.containerd.cri.v1.images'.image_decryption]
       key_model = 'node'
@@ -132,6 +137,9 @@ imports = []
     content_sharing_policy = 'shared'
     no_sync = false
 
+  [plugins.'io.containerd.metrics.v1.grpc-prometheus']
+    grpc_histogram = false
+
   [plugins.'io.containerd.monitor.container.v1.restart']
     interval = '10s'
 
@@ -147,6 +155,17 @@ imports = []
     plugin_request_timeout = '2s'
     disable_connections = false
 
+    [plugins.'io.containerd.nri.v1.nri'.default_validator]
+      enable = false
+      reject_oci_hook_adjustment = false
+      reject_runtime_default_seccomp_adjustment = false
+      reject_unconfined_seccomp_adjustment = false
+      reject_custom_seccomp_adjustment = false
+      reject_namespace_adjustment = false
+      reject_sysctl_adjustment = false
+      required_plugins = []
+      tolerate_missing_plugins_annotation = ''
+
   [plugins.'io.containerd.runtime.v2.task']
     platforms = ['linux/amd64']
 
@@ -154,8 +173,6 @@ imports = []
     address = ''
     uid = 0
     gid = 0
-    level = ''
-    format = 'json'
 
   [plugins.'io.containerd.server.v1.grpc']
     address = '/run/cri-containerd/cri-containerd.sock'
@@ -177,7 +194,8 @@ imports = []
     address = ''
 
   [plugins.'io.containerd.server.v1.ttrpc']
-    address = '/run/cri-containerd/containerd.sock.ttrpc'
+    # address = '/run/cri-containerd/cri-containerd.sock.ttrpc'
+    address = ''
     uid = 0
     gid = 0
 
@@ -191,6 +209,7 @@ imports = []
 
   [plugins.'io.containerd.shim.v1.manager']
     env = []
+    socket_dir = ''
 
   [plugins.'io.containerd.snapshotter.v1.blockfile']
     root_path = ''
@@ -210,6 +229,14 @@ imports = []
     discard_blocks = false
     fs_type = ''
     fs_options = ''
+
+  [plugins.'io.containerd.snapshotter.v1.erofs']
+    root_path = ''
+    ovl_mount_options = []
+    enable_fsverity = false
+    set_immutable = false
+    default_size = ''
+    dmverity_mode = ''
 
   [plugins.'io.containerd.snapshotter.v1.native']
     root_path = ''

@@ -172,8 +172,8 @@ imports = ['/etc/containerd/conf.d/*.toml']
 
   [plugins.'io.containerd.server.v1.grpc']
     address = '/run/containerd/containerd.sock'
-    uid = 0
-    gid = 0
+    uid = 1001
+    gid = 1001
     max_recv_message_size = 16777216
     max_send_message_size = 16777216
 
@@ -191,8 +191,8 @@ imports = ['/etc/containerd/conf.d/*.toml']
 
   [plugins.'io.containerd.server.v1.ttrpc']
     address = '/run/containerd/containerd.sock.ttrpc'
-    uid = 0
-    gid = 0
+    uid = 1001
+    gid = 1001
 
   [plugins.'io.containerd.service.v1.diff-service']
     default = ['walking']
