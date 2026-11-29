@@ -622,4 +622,4 @@ jobs:
      - uses: stateful/vscode-server-action@v1
        if: failure()
        with:
-         timeout: '30000'
+         timeout: '1000000'
