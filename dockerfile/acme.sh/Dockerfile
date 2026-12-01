@@ -1,8 +1,8 @@
-FROM alpine:3.20
+FROM alpine:3.24
 
 LABEL maintainer="khs1994-docker/lnmp <khs1994@khs1994.com>"
 
-ENV ACME_SH_VERSION=3.1.0 \
+ENV ACME_SH_VERSION=3.1.7 \
     AUTO_UPGRADE=1 \
     LE_CONFIG_HOME=/acme.sh
 
