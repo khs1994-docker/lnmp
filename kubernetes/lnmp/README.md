@@ -59,7 +59,7 @@ $ kubectl apply -k mysql/overlays/development -n lnmp
 # production
 # $ kubectl apply -k mysql/overlays/production -n lnmp-production
 
-# e.g. arm64
+# arm64
 $ kubectl apply -k mariadb/overlays/development -n lnmp
 ```
 

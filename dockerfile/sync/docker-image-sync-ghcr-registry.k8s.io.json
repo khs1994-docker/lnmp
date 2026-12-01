@@ -1,10 +1,10 @@
 [
   {
-    "source": "coredns/coredns:v1.12.1",
+    "source": "coredns/coredns:v1.15.0",
     "append": true
   },
   {
-    "source": "metrics-server/metrics-server:v0.9.0",
+    "source": "metrics-server/metrics-server:v0.9.1",
     "append": true
   },
   {

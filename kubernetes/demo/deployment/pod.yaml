@@ -14,17 +14,17 @@ spec:
   # 初始化容器
   initContainers:
   - name: "init"
-    image: "busybox"
+    image: "ghcr.io/khs1994-docker/docker.io/library/busybox:latest"
     command: ["ls"]
   # pod 可包含多个 container
   # 共享网络（ip addr 结果一样），故两个容器的端口不能冲突
   containers:
   - name: "demo-pod"
-    image: "nginx:alpine"
+    image: "ghcr.io/khs1994-docker/docker.io/library/nginx:alpine"
     # command:
     # args:
   - name: "demo-pod2"
-    image: "alpine:3.11"
+    image: "ghcr.io/khs1994-docker/docker.io/library/alpine:3.11"
     args:
       - sleep 3600
     command:

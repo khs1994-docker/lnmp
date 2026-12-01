@@ -11,12 +11,12 @@ metricsBindAddress: ##NODE_IP##:10249
 enableProfiling: true
 clusterCIDR: 10.244.0.0/16,fc00::/48
 hostnameOverride: ##NODE_NAME##
-mode: "ipvs"
+mode: "nftables"
 portRange: ""
-iptables:
-  masqueradeAll: false
-ipvs:
-  scheduler: rr
-  excludeCIDRs: []
+# iptables:
+#   masqueradeAll: false
+# ipvs:
+#   scheduler: rr
+#   excludeCIDRs: []
 # featureGates:
 #   IPv6DualStack: true

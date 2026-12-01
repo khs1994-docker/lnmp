@@ -2,7 +2,5 @@ resources:
   - "../base"
 images:
   - name: ghcr.io/khs1994-docker/registry.k8s.io/metrics-server/metrics-server
-    # newName: ccr.ccs.tencentyun.com/gcr-mirror/metrics-server
-    # newName: registry.cn-hangzhou.aliyuncs.com/google_containers/metrics-server
     # newTag: v0.6.3
     newName: docker.cnb.cool/khs1994-docker/registry.k8s.io/metrics-server-metrics-server

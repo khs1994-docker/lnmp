@@ -11,7 +11,7 @@ enableProfiling: true
 clusterCIDR: 10.244.0.0/16,fc00::/48
 hostnameOverride: ##NODE_NAME##
 portRange: ""
-mode: "ipvs"
+mode: "nftables"
 # mode: "iptables"
 iptables:
   masqueradeAll: false

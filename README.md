@@ -6,7 +6,7 @@
 
 ```bash
 LNMP_DOCKER_IMAGE_PREFIX=docker.cnb.cool/khs1994-docker/khs1994
-LNMP_LIBRARY_NS=ccr.ccs.tencentyun.com/library-mirror
+LNMP_LIBRARY_NS=docker.cnb.cool/khs1994-docker/library
 ```
 
 [![GitHub stars](https://img.shields.io/github/stars/khs1994-docker/lnmp.svg?style=social&label=Stars)](https://github.com/khs1994-docker/lnmp) [![GitHub release](https://img.shields.io/github/release/khs1994-docker/lnmp.svg)](https://github.com/khs1994-docker/lnmp/releases) [![GitHub (pre-)release](https://img.shields.io/github/release/khs1994-docker/lnmp/all.svg)](https://github.com/khs1994-docker/lnmp/releases) [![license](https://img.shields.io/github/license/khs1994-docker/lnmp.svg)](https://github.com/khs1994-docker/lnmp) [![Build Status](https://ci.khs1994.com/github/khs1994-docker/lnmp/status?branch=25.11)](https://ci.khs1994.com/github/khs1994-docker/lnmp)

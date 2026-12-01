@@ -9,7 +9,7 @@ version: "3.9"
 x-common:
   &common
   # image: "khs1994/nginx:${LNMP_NGINX_VERSION:-1.17.8}-alpine"
-  image: "nginx:${LNMP_NGINX_VERSION:-1.17.8}-alpine"
+  image: "ghcr.io/khs1994-docker/docker.io/library/nginx:${LNMP_NGINX_VERSION:-1.17.8}-alpine"
   restart: always
   env_file: ./scripts/cli/timezone.env
   networks:

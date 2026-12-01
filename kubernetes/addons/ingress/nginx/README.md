@@ -23,3 +23,7 @@ kubectl apply -f https://raw.githubusercontent.com/nginx/kubernetes-ingress/v5.8
 kubectl apply -f https://raw.githubusercontent.com/nginx/kubernetes-ingress/v5.8.1/deployments/service/loadbalancer.yaml
 kubectl apply -f https://raw.githubusercontent.com/nginx/kubernetes-ingress/v5.8.1/deployments/common/ingress-class.yaml
 ```
+
+```bash
+$ kubectl apply -k addons/ingress/nginx/cn/nodeport
+```

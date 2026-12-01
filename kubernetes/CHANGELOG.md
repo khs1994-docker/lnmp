@@ -11,6 +11,7 @@
 ## v1.35.0
 
 * kubelet `--pod-infra-container-image` removed
+* Deprecation of ipvs mode in kube-proxy
 
 ## v1.29.0
 
