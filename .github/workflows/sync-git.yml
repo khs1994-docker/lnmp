@@ -16,6 +16,7 @@ jobs:
     if: |
       contains( github.ref, 'refs/tags/' )
       || contains( github.event.head_commit.message, '[sync git]')
+      || contains( github.event.head_commit.message, '[sync k8s]')
       || contains( github.event.head_commit.message, '[syncer]')
       || github.event_name == 'workflow_dispatch'
     steps:
